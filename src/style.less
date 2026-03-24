@@ -1,0 +1,16 @@
+@size: 16px;
+
+#canvas {
+    display: grid;
+    > div {
+        width: @size;
+
+        > div {
+            height: @size;
+    
+            &.blank { background-color: black; }
+            &.snake { background-color: lime; }
+            &.apple { background-color: red; }
+        }
+    }
+}
